@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pragathi G | Full-Stack Web Developer & BCA Specialist</title>
+  <meta name="description" content="Futuristic cyber tech portfolio of Pragathi G - Full-Stack Web Developer & BCA Specialist showcasing Web Applications, Data Structures, DBMS, and Systems projects.">
+  <meta name="keywords" content="Pragathi G, BCA, Bachelor of Computer Applications, Software Developer, Full-Stack Developer, Data Structures, DBMS, Portfolio, Java, Python, JavaScript, React">
+  <meta name="author" content="Pragathi G">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Particle Background Canvas & Grid Overlay -->
+  <canvas id="canvas-bg"></canvas>
+  <div class="cyber-grid-overlay"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo">
+        <i class="fas fa-terminal logo-accent"></i>
+        <span><span id="user-logo-name">PRAGATHI</span><span class="logo-accent">.DEV</span></span>
+        <span class="logo-tag">BCA</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">System</a></li>
+        <li><a href="#about" class="nav-link">About & BCA</a></li>
+        <li><a href="#skills" class="nav-link">Tech Stack</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#timeline" class="nav-link">Timeline</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Cyber Terminal -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        
+        <!-- Left: Bio & Tagline -->
+        <div class="hero-content">
+          <div class="hero-status-badge">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE // STATUS: AVAILABLE FOR OPPORTUNITIES
+          </div>
+
+          <h1 class="hero-name">
+            Hi, I'm <span id="user-hero-name">Pragathi G</span>
+          </h1>
+
+          <div class="hero-subtitle">
+            <span id="typewriter-text"></span>
+            <span class="typewriter-cursor"></span>
+          </div>
+
+          <p class="hero-description">
+            A passionate <strong>Full-Stack Web Developer & BCA Specialist</strong>. Dedicated to writing clean, optimized code across Data Structures, Relational Databases, and building scalable modern web applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-code"></i> Explore Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fas fa-paper-plane"></i> Contact Me
+            </a>
+            <button id="quick-edit-trigger" class="btn btn-secondary" style="border-color:var(--neon-green); color:var(--neon-green);">
+              <i class="fas fa-gear"></i> Quick Edit Profile
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Cyber Terminal -->
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-controls">
+              <span class="control-dot dot-red"></span>
+              <span class="control-dot dot-yellow"></span>
+              <span class="control-dot dot-green"></span>
+            </div>
+            <div class="terminal-title">pragathi@cyber-terminal: ~ (zsh)</div>
+            <div><i class="fas fa-microchip" style="color:var(--neon-cyan);"></i></div>
+          </div>
+
+          <div class="terminal-body" id="terminal-body">
+            <div class="terminal-line">
+              Welcome to <span class="prompt-host">Pragathi G's BCA Cyber Terminal v2.5</span>
+            </div>
+            <div class="terminal-line">
+              Type <span class="prompt-host">help</span> to list executable commands or try typing <span class="prompt-host">about</span>, <span class="prompt-host">skills</span>, <span class="prompt-host">bca</span>, or <span class="prompt-host">projects</span>.
+            </div>
+            <div class="terminal-line" style="margin-bottom:0.75rem;">--------------------------------------------------</div>
+            
+            <div class="terminal-input-row">
+              <span class="prompt-user">guest@bca-terminal</span>:<span class="prompt-dir">~</span>$&nbsp;
+              <input type="text" id="terminal-input" class="terminal-input" placeholder="type 'help' and press enter..." autocomplete="off" spellcheck="false">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About & BCA Specialization Section -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Academic Excellence</span>
+          <h2 class="section-title">BCA Core Competencies</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="bca-grid">
+          <!-- Card 1: DSA -->
+          <div class="glass-card">
+            <div class="card-icon"><i class="fas fa-diagram-project"></i></div>
+            <h3 class="bca-card-title">Data Structures & Algorithms</h3>
+            <p class="bca-card-desc">Strong foundation in memory management, arrays, linked lists, trees, graphs, sorting algorithms, and Big-O asymptotic analysis.</p>
+            <div class="bca-tag-list">
+              <span class="bca-tag">Arrays & Linked Lists</span>
+              <span class="bca-tag">Trees & Graphs</span>
+              <span class="bca-tag">Big-O Analysis</span>
+            </div>
+          </div>
+
+          <!-- Card 2: DBMS -->
+          <div class="glass-card">
+            <div class="card-icon"><i class="fas fa-database"></i></div>
+            <h3 class="bca-card-title">Database Systems (DBMS)</h3>
+            <p class="bca-card-desc">Design and optimization of normalized relational databases, complex SQL queries, ACID transactions, and MySQL database indexing.</p>
+            <div class="bca-tag-list">
+              <span class="bca-tag">SQL & MySQL</span>
+              <span class="bca-tag">Normalization</span>
+              <span class="bca-tag">ACID Principles</span>
+            </div>
+          </div>
+
+          <!-- Card 3: OOP -->
+          <div class="glass-card">
+            <div class="card-icon"><i class="fas fa-cubes"></i></div>
+            <h3 class="bca-card-title">Object-Oriented Programming</h3>
+            <p class="bca-card-desc">Mastery over OOP concepts including Encapsulation, Inheritance, Polymorphism, and Abstraction using C++ and Java.</p>
+            <div class="bca-tag-list">
+              <span class="bca-tag">Java OOP</span>
+              <span class="bca-tag">C++ Mechanics</span>
+              <span class="bca-tag">Design Patterns</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Web Tech -->
+          <div class="glass-card">
+            <div class="card-icon"><i class="fas fa-globe"></i></div>
+            <h3 class="bca-card-title">Web Technologies</h3>
+            <p class="bca-card-desc">Full-Stack web application development utilizing modern HTML5, CSS3, JavaScript ES6+, React, Node.js, and REST APIs.</p>
+            <div class="bca-tag-list">
+              <span class="bca-tag">React.js</span>
+              <span class="bca-tag">Node.js</span>
+              <span class="bca-tag">REST APIs</span>
+            </div>
+          </div>
+
+          <!-- Card 5: Computer Networks -->
+          <div class="glass-card">
+            <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+            <h3 class="bca-card-title">Computer Networks</h3>
+            <p class="bca-card-desc">Deep understanding of OSI 7-Layer model, TCP/IP protocol suite, socket programming, IP routing, and network security health.</p>
+            <div class="bca-tag-list">
+              <span class="bca-tag">TCP/IP & OSI</span>
+              <span class="bca-tag">Socket Programming</span>
+              <span class="bca-tag">Subnetting</span>
+            </div>
+          </div>
+
+          <!-- Card 6: Software Engineering -->
+          <div class="glass-card">
+            <div class="card-icon"><i class="fas fa-list-check"></i></div>
+            <h3 class="bca-card-title">Software Engineering</h3>
+            <p class="bca-card-desc">SDLC methodologies (Agile, Waterfall), software testing, version control with Git/GitHub, and system architecture planning.</p>
+            <div class="bca-tag-list">
+              <span class="bca-tag">SDLC & Agile</span>
+              <span class="bca-tag">Git Version Control</span>
+              <span class="bca-tag">Testing & Quality</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Matrix Section -->
+    <section id="skills" class="section-padding" style="background: rgba(10, 14, 28, 0.4);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Technical Matrix</span>
+          <h2 class="section-title">Languages & Frameworks</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="skills-wrapper">
+          <!-- Programming Languages -->
+          <div class="glass-card">
+            <h3 class="skill-category-title"><i class="fas fa-code"></i> Programming Languages</h3>
+            
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">C / C++</span><span class="skill-percentage">90%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="90"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Java</span><span class="skill-percentage">85%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="85"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">JavaScript (ES6+)</span><span class="skill-percentage">88%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="88"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Python</span><span class="skill-percentage">80%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="80"></div></div>
+            </div>
+          </div>
+
+          <!-- Web Development -->
+          <div class="glass-card">
+            <h3 class="skill-category-title"><i class="fas fa-layer-group"></i> Web Frameworks</h3>
+            
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">HTML5 / CSS3 / SASS</span><span class="skill-percentage">95%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="95"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">React.js</span><span class="skill-percentage">82%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="82"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Node.js & Express</span><span class="skill-percentage">85%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="85"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">RESTful APIs & JSON</span><span class="skill-percentage">90%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="90"></div></div>
+            </div>
+          </div>
+
+          <!-- Databases & Tools -->
+          <div class="glass-card">
+            <h3 class="skill-category-title"><i class="fas fa-server"></i> Databases & Tools</h3>
+            
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">MySQL / Relational SQL</span><span class="skill-percentage">88%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="88"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">MongoDB</span><span class="skill-percentage">75%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="75"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Git & GitHub</span><span class="skill-percentage">90%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="90"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Linux CLI & Shell Scripting</span><span class="skill-percentage">78%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-level="78"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Projects Section -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Portfolio Matrix</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="filter-container">
+          <button class="filter-btn active" data-filter="all">All Systems</button>
+          <button class="filter-btn" data-filter="dsa">DSA & Algorithms</button>
+          <button class="filter-btn" data-filter="web-db">Web & Databases</button>
+          <button class="filter-btn" data-filter="cyber-tools">Cyber & Networks</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        </div>
+
+        <div class="projects-grid" id="projects-container"></div>
+      </div>
+    </section>
+
+    <!-- Academic & Career Timeline Section -->
+    <section id="timeline" class="section-padding" style="background: rgba(10, 14, 28, 0.4);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Trajectory</span>
+          <h2 class="section-title">Academic & Project Timeline</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023 - PRESENT</div>
+            <h3 class="timeline-title">Bachelor of Computer Applications (BCA)</h3>
+            <div class="timeline-institution">University Department of Computer Applications</div>
+            <p class="timeline-body">Specializing in Advanced Software Engineering, Data Structures, Database Systems, Web Technologies, and Computer Networking.</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024</div>
+            <h3 class="timeline-title">Full-Stack Web Development Specialization</h3>
+            <div class="timeline-institution">Online Tech Certification</div>
+            <p class="timeline-body">Completed hands-on certification covering React.js, Node.js, Express, MongoDB, RESTful API design, and cloud deployment.</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024</div>
+            <h3 class="timeline-title">Algorithmic & Hackathon Showcase</h3>
+            <div class="timeline-institution">College Tech Fest</div>
+            <p class="timeline-body">Built and presented "CyberPath", an interactive pathfinding graph visualizer, winning 1st place in the software competition.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Initiate Signal</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details -->
+          <div class="glass-card">
+            <h3 style="font-family:var(--font-header); font-size:1.4rem; margin-bottom:1rem; color:var(--text-primary);">Let's Collaborate</h3>
+            <p style="color:var(--text-secondary); margin-bottom:1.5rem;">I am currently seeking full-stack software development internships, freelance projects, and entry-level software engineering roles.</p>
+
+            <div class="contact-info-list">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <div class="contact-label">EMAIL ADDRESS</div>
+                  <a href="mailto:pragathi.g@example.com" id="user-contact-email" class="contact-value btn-social-email">pragathi.g@example.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                <div>
+                  <div class="contact-label">LOCATION</div>
+                  <div class="contact-value" id="user-contact-location">Available Globally / Remote & On-Site</div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div>
+                  <div class="contact-label">DEGREE</div>
+                  <div class="contact-value" id="user-contact-degree">Bachelor of Computer Applications (BCA)</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="social-links">
+              <a href="https://github.com/pragathig2006" target="_blank" class="social-btn btn-social-github" title="GitHub Profile"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/pragathig" target="_blank" class="social-btn btn-social-linkedin" title="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" target="_blank" class="social-btn btn-social-twitter" title="Twitter Profile"><i class="fab fa-x-twitter"></i></a>
+              <a href="mailto:pragathi.g@example.com" class="social-btn btn-social-email" title="Send Direct Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+
+          <!-- Right: Cyber Form -->
+          <div class="glass-card">
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="name" class="form-label">YOUR NAME</label>
+                <input type="text" id="name" class="form-input" placeholder="e.g. Sarah Jenkins" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">YOUR EMAIL</label>
+                <input type="email" id="email" class="form-input" placeholder="e.g. sarah@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">SUBJECT</label>
+                <input type="text" id="subject" class="form-input" placeholder="e.g. Internship Opportunity / Project Collaboration" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">MESSAGE</label>
+                <textarea id="message" class="form-textarea" placeholder="Type your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+                <i class="fas fa-paper-plane"></i> Dispatch Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer style="background: var(--bg-primary); border-top:1px solid rgba(0, 240, 255, 0.12); padding: 2rem 0; text-align:center;">
+    <div class="container">
+      <p style="color:var(--text-secondary); font-family:var(--font-code); font-size:0.85rem;">
+        &copy; 2026 Pragathi G. Built for BCA & Software Engineering. All Systems Operational.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal Popup -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeProjectModal()"><i class="fas fa-xmark"></i></button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Quick Edit Profile Modal -->
+  <div class="modal-overlay" id="quick-edit-modal">
+    <div class="modal-content" style="max-width: 540px;">
+      <button class="modal-close" onclick="closeQuickEditModal()"><i class="fas fa-xmark"></i></button>
+      <h2 class="section-title" style="font-size:1.5rem; text-align:left; margin-bottom:0.5rem;">⚙️ Quick Profile Editor</h2>
+      <p style="color:var(--text-secondary); font-size:0.88rem; margin-bottom:1.5rem;">Update your profile and links anytime!</p>
+      
+      <form id="quick-edit-form">
+        <div class="form-group">
+          <label for="edit-name" class="form-label">YOUR FULL NAME</label>
+          <input type="text" id="edit-name" class="form-input" value="Pragathi G" required>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-title" class="form-label">TITLE / TAGLINE</label>
+          <input type="text" id="edit-title" class="form-input" value="Full-Stack Web Developer & BCA Specialist | Building Scalable Web Apps">
+        </div>
+
+        <div class="form-group">
+          <label for="edit-linkedin" class="form-label">LINKEDIN URL</label>
+          <input type="url" id="edit-linkedin" class="form-input" value="https://www.linkedin.com/in/pragathig">
+        </div>
+
+        <div class="form-group">
+          <label for="edit-github" class="form-label">GITHUB URL</label>
+          <input type="url" id="edit-github" class="form-input" value="https://github.com/pragathig2006">
+        </div>
+
+        <div class="form-group">
+          <label for="edit-email" class="form-label">EMAIL ADDRESS</label>
+          <input type="email" id="edit-email" class="form-input" value="pragathi.g@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="edit-location" class="form-label">LOCATION</label>
+          <input type="text" id="edit-location" class="form-input" value="Available Globally / Remote & On-Site">
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+          <i class="fas fa-check"></i> Save & Apply Changes
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Miniature Cyber Butterfly Mascot Widget -->
+  <div class="butterfly-widget" id="butterfly-widget" title="Click for a Butterfly surprise! 🦋">
+    <div class="butterfly-speech" id="butterfly-speech">Hello! 🦋 Click me!</div>
+    <div class="butterfly-svg-container">
+      <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="wingGradCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.9" />
+            <stop offset="100%" stop-color="#7000ff" stop-opacity="0.7" />
+          </linearGradient>
+          <linearGradient id="wingGradPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ff007f" stop-opacity="0.85" />
+            <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.7" />
+          </linearGradient>
+        </defs>
+
+        <!-- Left Wing -->
+        <g class="wing-left">
+          <path d="M50,45 C30,10 5,20 12,48 C16,65 38,62 50,52 Z" fill="url(#wingGradCyan)" stroke="#00f0ff" stroke-width="1.5" />
+          <path d="M50,52 C32,58 10,75 22,88 C34,95 48,72 50,56 Z" fill="url(#wingGradPurple)" stroke="#7000ff" stroke-width="1.5" />
+          <circle cx="28" cy="36" r="3" fill="#fff" opacity="0.8" />
+          <circle cx="34" cy="72" r="2.5" fill="#00f0ff" opacity="0.9" />
+        </g>
+
+        <!-- Right Wing -->
+        <g class="wing-right">
+          <path d="M50,45 C70,10 95,20 88,48 C84,65 62,62 50,52 Z" fill="url(#wingGradCyan)" stroke="#00f0ff" stroke-width="1.5" />
+          <path d="M50,52 C68,58 90,75 78,88 C66,95 52,72 50,56 Z" fill="url(#wingGradPurple)" stroke="#7000ff" stroke-width="1.5" />
+          <circle cx="72" cy="36" r="3" fill="#fff" opacity="0.8" />
+          <circle cx="66" cy="72" r="2.5" fill="#00f0ff" opacity="0.9" />
+        </g>
+
+        <!-- Butterfly Body & Cyber Antenna -->
+        <path d="M50,30 Q53,50 50,75 Q47,50 50,30 Z" fill="#0e1122" stroke="#00f0ff" stroke-width="2" />
+        <circle cx="50" cy="32" r="4" fill="#00f0ff" />
+        <!-- Antennae -->
+        <path d="M49,30 Q42,15 35,12" fill="none" stroke="#00f0ff" stroke-width="1.8" stroke-linecap="round" />
+        <path d="M51,30 Q58,15 65,12" fill="none" stroke="#00f0ff" stroke-width="1.8" stroke-linecap="round" />
+        <circle cx="35" cy="12" r="2" fill="#ff007f" />
+        <circle cx="65" cy="12" r="2" fill="#ff007f" />
+      </svg>
+    </div>
+  </div>
+
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

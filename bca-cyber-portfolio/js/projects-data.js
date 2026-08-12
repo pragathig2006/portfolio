@@ -1,0 +1,62 @@
+const projectsData = [
+  {
+    id: 1,
+    title: "CyberPath - Algorithmic Path Visualizer",
+    category: "dsa",
+    categoryLabel: "DSA & Algorithms",
+    description: "An interactive graph pathfinding visualizer illustrating Dijkstra, A*, BFS, and DFS with real-time maze creation and node step analysis.",
+    longDescription: "Built as a core Data Structures & Algorithms showcase project during BCA by Pragathi G. Users can interactively draw custom wall obstacles, set target nodes, adjust execution speed, and analyze time/space complexities on the fly.",
+    tags: ["Data Structures", "JavaScript", "HTML5 Canvas", "Algorithms"],
+    metrics: { "Time Complexity": "O((V + E) log V)", "Algorithms": "4 Supported", "Render Speed": "60 FPS" },
+    demoUrl: "#",
+    githubUrl: "https://github.com/pragathig2006/cyber-pathfinder",
+    featured: true,
+    badge: "DSA Core",
+    icon: "fa-diagram-project"
+  },
+  {
+    id: 2,
+    title: "Nexus DBMS & Auth Management Portal",
+    category: "web-db",
+    categoryLabel: "Web & Databases",
+    description: "Secure Student Information System with normalized MySQL relational architecture, stored procedures, and role-based JWT access.",
+    longDescription: "A practical application of Database Management Systems (DBMS) and Relational Database Concepts by Pragathi G. Incorporates ACID compliance, complex multi-table SQL joins, automated indexing, and encrypted passwords.",
+    tags: ["MySQL", "Node.js", "SQL", "Express", "JWT Security"],
+    metrics: { "DB Engine": "MySQL 8.0", "Security": "Bcrypt + JWT", "Queries/sec": "1,200+" },
+    demoUrl: "#",
+    githubUrl: "https://github.com/pragathig2006/nexus-dbms-portal",
+    featured: true,
+    badge: "Database",
+    icon: "fa-database"
+  },
+  {
+    id: 3,
+    title: "NetSentinel Socket & Traffic Inspector",
+    category: "cyber-tools",
+    categoryLabel: "Cyber & Networks",
+    description: "Multi-threaded network socket analyzer & port scanner utility written in Python & C++ for inspecting protocol health and open ports.",
+    longDescription: "Demonstrates practical knowledge of Computer Networks (OSI & TCP/IP models). Features ICMP ping sweeps, multithreaded port probing, header dissection, and automated log reporting.",
+    tags: ["Python", "C++", "Sockets", "Computer Networks", "Cyber Security"],
+    metrics: { "Threads": "100 Active", "Protocols": "TCP / UDP / ICMP", "Scan Speed": "500 ports/s" },
+    demoUrl: "#",
+    githubUrl: "https://github.com/pragathig2006/netsentinel-analyzer",
+    featured: true,
+    badge: "Networking",
+    icon: "fa-shield-halved"
+  },
+  {
+    id: 4,
+    title: "EduCampus Academic Vault & AI Bot",
+    category: "fullstack",
+    categoryLabel: "Full Stack",
+    description: "Smart academic repository for BCA students providing instant access to course notes, previous papers, and intelligent Q&A assistance.",
+    longDescription: "A modern web application built to streamline college resources by Pragathi G. Combines a dynamic frontend interface with a lightweight backend database to catalog subject syllabi and learning resources.",
+    tags: ["React", "Node.js", "MongoDB", "JavaScript", "REST API"],
+    metrics: { "Response Time": "< 180ms", "Resource Count": "600+ Files", "Search": "Real-Time" },
+    demoUrl: "#",
+    githubUrl: "https://github.com/pragathig2006/educampus-vault",
+    featured: false,
+    badge: "Full Stack",
+    icon: "fa-brain"
+  }
+];
